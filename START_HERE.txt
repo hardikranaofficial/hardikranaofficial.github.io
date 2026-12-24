@@ -1,0 +1,45 @@
+HARDIK RANA — PROFESSIONAL PORTFOLIO
+====================================
+
+PREVIEW ON YOUR COMPUTER (no hosting required)
+1. Download the ZIP file and right-click it.
+2. Choose "Extract All".
+3. Open the extracted folder and double-click index.html.
+   The portfolio opens in your browser. Keep the assets folder,
+   styles.css and script.js next to index.html.
+
+FREE HOSTING ON GITHUB PAGES
+1. Create or sign into Hardik's GitHub account.
+2. Choose a username. For example, if the username is hardikrana,
+   create a new PUBLIC repository named hardikrana.github.io.
+   Use the actual chosen username (lowercase is recommended).
+3. Initialize the repository with a README if desired. In the Code
+   tab, use Add file > Upload files.
+4. Upload the CONTENTS of the extracted folder, not the ZIP itself
+   or its containing folder. Keep the directory structure intact:
+     index.html
+     styles.css
+     script.js
+     assets/
+     .nojekyll (optional for this static site)
+   START_HERE.txt is only a guide; it need not be uploaded.
+5. Commit the files to the main branch.
+6. Open the repository's Settings > Pages. Under Build and deployment,
+   select Deploy from a branch, choose main and / (root), then Save.
+7. After GitHub finishes publishing, the website URL is:
+   https://YOUR-GITHUB-USERNAME.github.io/
+   It can take a few minutes for publishing to finish.
+8. Test the published website on Android, iPhone and desktop.
+
+IMPORTANT BEFORE PUBLICATION
+Free GitHub Pages uses a public repository. Ensure Hardik approves
+the profile, contact information, photo selection and rights to publish
+the photos, including any permissions necessary for other performers.
+No account creation or public publication has been done by the assistant.
+
+Official GitHub instructions:
+https://docs.github.com/en/pages/quickstart
+https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+
+This is a static website: no database, backend, subscription, runtime
+installation, or external font dependency is needed.
